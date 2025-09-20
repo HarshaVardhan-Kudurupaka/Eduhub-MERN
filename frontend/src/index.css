@@ -1,0 +1,188 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* Navbar */
+nav {
+  background-color: #1e40af;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #3b82f6;
+}
+
+nav button {
+  padding: 8px 12px;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background-color: #f87171;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Landing Page */
+.landing {
+  text-align: center;
+}
+
+.landing h1 {
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+.landing p {
+  margin-bottom: 30px;
+  font-size: 18px;
+  color: #555;
+}
+
+.landing .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.landing button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.landing button:hover {
+  opacity: 0.9;
+}
+
+.landing button.login {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.landing button.register {
+  background-color: #10b981;
+  color: white;
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button.submit-btn {
+  background-color: #1e40af;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.submit-btn:hover {
+  background-color: #3b82f6;
+}
+
+/* Courses List */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+ul li {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background-color: #e0e7ff;
+}
+
+ul li a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #1e40af;
+}
+
+/* Course Detail */
+.course-detail h2 {
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+.course-detail p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.course-detail button {
+  background-color: #10b981;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.course-detail button:hover {
+  background-color: #059669;
+}
